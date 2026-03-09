@@ -1,0 +1,1369 @@
+[0m09:29:19.528700 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b65d8b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b41ad010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b41ae190>]}
+
+
+============================== 09:29:19.534746 | 277bb3db-6d2c-49bc-8097-cf60978a946c ==============================
+[0m09:29:19.534746 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:29:19.536455 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/opt/airflow/dbt/movietrends', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'printer_width': '80', 'static_parser': 'True', 'partial_parse': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'introspect': 'True', 'invocation_command': 'dbt deps', 'empty': 'None', 'version_check': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False', 'debug': 'False', 'log_path': '/opt/airflow/dbt/movietrends/logs'}
+[0m09:29:19.703081 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '277bb3db-6d2c-49bc-8097-cf60978a946c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b3f78ad0>]}
+[0m09:29:19.726129 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m09:29:19.730952 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m09:29:19.733779 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.25747263, "process_in_blocks": "53240", "process_kernel_time": 0.203948, "process_mem_max_rss": "108032", "process_out_blocks": "1192", "process_user_time": 1.145248}
+[0m09:29:19.734403 [debug] [MainThread]: Command `dbt deps` succeeded at 09:29:19.734306 after 0.26 seconds
+[0m09:29:19.734899 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b88c0210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b41b54d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cc6b897a8d0>]}
+[0m09:29:19.735394 [debug] [MainThread]: Flushing usage events
+[0m09:29:20.291457 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:29:22.126756 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a7462c8cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a7463d3890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a746329a10>]}
+
+
+============================== 09:29:22.132304 | 1879988c-7991-48aa-9645-2b706e2c4518 ==============================
+[0m09:29:22.132304 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:29:22.133279 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'no_print': 'None', 'profiles_dir': '/opt/airflow/dbt/movietrends', 'introspect': 'True', 'debug': 'False', 'target_path': 'None', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'log_format': 'default', 'use_colors': 'True', 'invocation_command': 'dbt build', 'printer_width': '80', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': '/opt/airflow/dbt/movietrends/logs', 'write_json': 'True', 'static_parser': 'True', 'empty': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'cache_selected_only': 'False'}
+[0m09:29:22.314710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a7459ce3d0>]}
+[0m09:29:22.353693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a745559650>]}
+[0m09:29:22.355080 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m09:29:22.410293 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m09:29:22.414342 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m09:29:22.415631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a74555e6d0>]}
+[0m09:29:23.235087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a74457e490>]}
+[0m09:29:23.296051 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt/movietrends/target/manifest.json
+[0m09:29:23.306806 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt/movietrends/target/semantic_manifest.json
+[0m09:29:23.332904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a740bdb9d0>]}
+[0m09:29:23.333526 [info ] [MainThread]: Found 3 models, 8 data tests, 1 source, 462 macros
+[0m09:29:23.335484 [info ] [MainThread]: 
+[0m09:29:23.336412 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m09:29:23.337008 [info ] [MainThread]: 
+[0m09:29:23.337790 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m09:29:23.341096 [debug] [ThreadPool]: Acquiring new postgres connection 'list_warehouse'
+[0m09:29:23.365582 [debug] [ThreadPool]: Using postgres connection "list_warehouse"
+[0m09:29:23.366271 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m09:29:23.366799 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:29:23.376317 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.009 seconds
+[0m09:29:23.380944 [debug] [ThreadPool]: On list_warehouse: Close
+[0m09:29:23.385178 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now list_warehouse_public)
+[0m09:29:23.394349 [debug] [ThreadPool]: Using postgres connection "list_warehouse_public"
+[0m09:29:23.394989 [debug] [ThreadPool]: On list_warehouse_public: BEGIN
+[0m09:29:23.395468 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:29:23.399205 [debug] [ThreadPool]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.399820 [debug] [ThreadPool]: Using postgres connection "list_warehouse_public"
+[0m09:29:23.400346 [debug] [ThreadPool]: On list_warehouse_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "list_warehouse_public"} */
+select
+      'warehouse' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'warehouse' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'warehouse' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m09:29:23.407718 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.007 seconds
+[0m09:29:23.408983 [debug] [ThreadPool]: On list_warehouse_public: ROLLBACK
+[0m09:29:23.409553 [debug] [ThreadPool]: On list_warehouse_public: Close
+[0m09:29:23.412795 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.413336 [debug] [MainThread]: On master: BEGIN
+[0m09:29:23.413780 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:29:23.417346 [debug] [MainThread]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.417968 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.418570 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m09:29:23.424923 [debug] [MainThread]: SQL status: SELECT 0 in 0.005 seconds
+[0m09:29:23.426154 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a740bd2e90>]}
+[0m09:29:23.426793 [debug] [MainThread]: On master: ROLLBACK
+[0m09:29:23.427437 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.427952 [debug] [MainThread]: On master: BEGIN
+[0m09:29:23.428949 [debug] [MainThread]: SQL status: BEGIN in 0.000 seconds
+[0m09:29:23.429586 [debug] [MainThread]: On master: COMMIT
+[0m09:29:23.430200 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.430709 [debug] [MainThread]: On master: COMMIT
+[0m09:29:23.431341 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m09:29:23.432605 [debug] [MainThread]: On master: Close
+[0m09:29:23.436846 [debug] [Thread-1 (]: Began running node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:29:23.437143 [debug] [Thread-2 (]: Began running node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:29:23.437631 [info ] [Thread-1 (]: 1 of 11 START test source_not_null_warehouse_bronze_movies_movie_id ............ [RUN]
+[0m09:29:23.438184 [info ] [Thread-2 (]: 2 of 11 START test source_unique_warehouse_bronze_movies_movie_id .............. [RUN]
+[0m09:29:23.439732 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_warehouse_public, now test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee)
+[0m09:29:23.440420 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b'
+[0m09:29:23.440924 [debug] [Thread-1 (]: Began compiling node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:29:23.441399 [debug] [Thread-2 (]: Began compiling node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:29:23.502147 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:29:23.506363 [debug] [Thread-2 (]: Writing injected SQL for node "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:29:23.514402 [debug] [Thread-1 (]: Began executing node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:29:23.527585 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:29:23.528078 [debug] [Thread-2 (]: Began executing node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:29:23.530251 [debug] [Thread-2 (]: Writing runtime sql for node "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:29:23.541843 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:29:23.542365 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: BEGIN
+[0m09:29:23.542843 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:29:23.543123 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:29:23.544395 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: BEGIN
+[0m09:29:23.545143 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m09:29:23.547648 [debug] [Thread-1 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:29:23.548326 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:29:23.548840 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "warehouse"."public"."bronze_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.549094 [debug] [Thread-2 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.549777 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:29:23.550245 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."public"."bronze_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.550487 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:29:23.553637 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: ROLLBACK
+[0m09:29:23.553883 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.003 seconds
+[0m09:29:23.554401 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: Close
+[0m09:29:23.555440 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: ROLLBACK
+[0m09:29:23.556250 [info ] [Thread-1 (]: 1 of 11 PASS source_not_null_warehouse_bronze_movies_movie_id .................. [[32mPASS[0m in 0.12s]
+[0m09:29:23.556741 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: Close
+[0m09:29:23.557336 [debug] [Thread-1 (]: Finished running node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:29:23.558024 [info ] [Thread-2 (]: 2 of 11 PASS source_unique_warehouse_bronze_movies_movie_id .................... [[32mPASS[0m in 0.12s]
+[0m09:29:23.560457 [debug] [Thread-2 (]: Finished running node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:29:23.562407 [debug] [Thread-4 (]: Began running node model.movietrends.silver_movies
+[0m09:29:23.564512 [info ] [Thread-4 (]: 3 of 11 START sql view model public.silver_movies .............................. [RUN]
+[0m09:29:23.565250 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.movietrends.silver_movies'
+[0m09:29:23.565802 [debug] [Thread-4 (]: Began compiling node model.movietrends.silver_movies
+[0m09:29:23.567964 [debug] [Thread-4 (]: Writing injected SQL for node "model.movietrends.silver_movies"
+[0m09:29:23.587724 [debug] [Thread-4 (]: Began executing node model.movietrends.silver_movies
+[0m09:29:23.607545 [debug] [Thread-4 (]: Writing runtime sql for node "model.movietrends.silver_movies"
+[0m09:29:23.613391 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:29:23.613914 [debug] [Thread-4 (]: On model.movietrends.silver_movies: BEGIN
+[0m09:29:23.614366 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m09:29:23.618178 [debug] [Thread-4 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.618700 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:29:23.619201 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+
+  create view "warehouse"."public"."silver_movies__dbt_tmp"
+    
+    
+  as (
+    with src as (
+  select * from "warehouse"."public"."bronze_movies"
+)
+select
+  movie_id,
+  title,
+  release_date,
+  release_year,
+  original_language,
+  popularity,
+  vote_average,
+  vote_count,
+  runtime,
+  revenue,
+  budget,
+  genres
+from src
+where movie_id is not null
+  );
+[0m09:29:23.623532 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.004 seconds
+[0m09:29:23.627517 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:29:23.628022 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+alter table "warehouse"."public"."silver_movies__dbt_tmp" rename to "silver_movies"
+[0m09:29:23.629038 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m09:29:23.636930 [debug] [Thread-4 (]: On model.movietrends.silver_movies: COMMIT
+[0m09:29:23.639570 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:29:23.640142 [debug] [Thread-4 (]: On model.movietrends.silver_movies: COMMIT
+[0m09:29:23.642462 [debug] [Thread-4 (]: SQL status: COMMIT in 0.002 seconds
+[0m09:29:23.647907 [debug] [Thread-4 (]: Applying DROP to: "warehouse"."public"."silver_movies__dbt_backup"
+[0m09:29:23.651409 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:29:23.651924 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+drop view if exists "warehouse"."public"."silver_movies__dbt_backup" cascade
+[0m09:29:23.653735 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m09:29:23.654866 [debug] [Thread-4 (]: On model.movietrends.silver_movies: Close
+[0m09:29:23.656960 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a747a80650>]}
+[0m09:29:23.658138 [info ] [Thread-4 (]: 3 of 11 OK created sql view model public.silver_movies ......................... [[32mCREATE VIEW[0m in 0.09s]
+[0m09:29:23.658926 [debug] [Thread-4 (]: Finished running node model.movietrends.silver_movies
+[0m09:29:23.659995 [debug] [Thread-1 (]: Began running node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:29:23.660262 [debug] [Thread-2 (]: Began running node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:29:23.660534 [debug] [Thread-3 (]: Began running node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:29:23.660798 [debug] [Thread-4 (]: Began running node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:29:23.661141 [info ] [Thread-1 (]: 4 of 11 START test not_null_silver_movies_movie_id ............................. [RUN]
+[0m09:29:23.661745 [info ] [Thread-2 (]: 5 of 11 START test not_null_silver_movies_original_language .................... [RUN]
+[0m09:29:23.662333 [info ] [Thread-3 (]: 6 of 11 START test not_null_silver_movies_release_year ......................... [RUN]
+[0m09:29:23.662929 [info ] [Thread-4 (]: 7 of 11 START test unique_silver_movies_movie_id ............................... [RUN]
+[0m09:29:23.664018 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee, now test.movietrends.not_null_silver_movies_movie_id.a903205d5e)
+[0m09:29:23.664665 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b, now test.movietrends.not_null_silver_movies_original_language.91f71b8f58)
+[0m09:29:23.665255 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.movietrends.not_null_silver_movies_release_year.501ba22a4c'
+[0m09:29:23.665769 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.movietrends.silver_movies, now test.movietrends.unique_silver_movies_movie_id.1e3141e085)
+[0m09:29:23.666203 [debug] [Thread-1 (]: Began compiling node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:29:23.666626 [debug] [Thread-2 (]: Began compiling node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:29:23.667054 [debug] [Thread-3 (]: Began compiling node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:29:23.667821 [debug] [Thread-4 (]: Began compiling node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:29:23.671654 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:29:23.674941 [debug] [Thread-2 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:29:23.677972 [debug] [Thread-3 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:29:23.680723 [debug] [Thread-4 (]: Writing injected SQL for node "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:29:23.692107 [debug] [Thread-2 (]: Began executing node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:29:23.695864 [debug] [Thread-2 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:29:23.696792 [debug] [Thread-4 (]: Began executing node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:29:23.698944 [debug] [Thread-1 (]: Began executing node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:29:23.701042 [debug] [Thread-4 (]: Writing runtime sql for node "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:29:23.701309 [debug] [Thread-3 (]: Began executing node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:29:23.703450 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:29:23.710464 [debug] [Thread-3 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:29:23.721070 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:29:23.723504 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: BEGIN
+[0m09:29:23.725345 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:29:23.727055 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m09:29:23.729095 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:29:23.729566 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: BEGIN
+[0m09:29:23.734054 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: BEGIN
+[0m09:29:23.734635 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:29:23.735437 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m09:29:23.736297 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:29:23.736989 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: BEGIN
+[0m09:29:23.737895 [debug] [Thread-2 (]: SQL status: BEGIN in 0.011 seconds
+[0m09:29:23.740944 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m09:29:23.741500 [debug] [Thread-4 (]: SQL status: BEGIN in 0.006 seconds
+[0m09:29:23.741879 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:29:23.742343 [debug] [Thread-1 (]: SQL status: BEGIN in 0.006 seconds
+[0m09:29:23.742951 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:29:23.744894 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select original_language
+from "warehouse"."public"."silver_movies"
+where original_language is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.745448 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:29:23.745686 [debug] [Thread-3 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:29:23.746057 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.unique_silver_movies_movie_id.1e3141e085"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."public"."silver_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.748236 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "warehouse"."public"."silver_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.748554 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:29:23.748931 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:29:23.751544 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: ROLLBACK
+[0m09:29:23.751855 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.002 seconds
+[0m09:29:23.752090 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.002 seconds
+[0m09:29:23.752516 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select release_year
+from "warehouse"."public"."silver_movies"
+where release_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.753093 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: Close
+[0m09:29:23.753966 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: ROLLBACK
+[0m09:29:23.754907 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: ROLLBACK
+[0m09:29:23.757103 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:29:23.756834 [info ] [Thread-2 (]: 5 of 11 PASS not_null_silver_movies_original_language .......................... [[32mPASS[0m in 0.09s]
+[0m09:29:23.757985 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: Close
+[0m09:29:23.758592 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: Close
+[0m09:29:23.759639 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: ROLLBACK
+[0m09:29:23.760243 [debug] [Thread-2 (]: Finished running node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:29:23.760884 [info ] [Thread-1 (]: 4 of 11 PASS not_null_silver_movies_movie_id ................................... [[32mPASS[0m in 0.10s]
+[0m09:29:23.761487 [info ] [Thread-4 (]: 7 of 11 PASS unique_silver_movies_movie_id ..................................... [[32mPASS[0m in 0.10s]
+[0m09:29:23.762437 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: Close
+[0m09:29:23.763312 [debug] [Thread-1 (]: Finished running node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:29:23.763924 [debug] [Thread-4 (]: Finished running node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:29:23.764536 [info ] [Thread-3 (]: 6 of 11 PASS not_null_silver_movies_release_year ............................... [[32mPASS[0m in 0.10s]
+[0m09:29:23.765933 [debug] [Thread-3 (]: Finished running node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:29:23.766797 [debug] [Thread-2 (]: Began running node model.movietrends.gold_genre_kpis
+[0m09:29:23.767056 [debug] [Thread-1 (]: Began running node model.movietrends.gold_year_kpis
+[0m09:29:23.767784 [info ] [Thread-2 (]: 8 of 11 START sql view model public.gold_genre_kpis ............................ [RUN]
+[0m09:29:23.768380 [info ] [Thread-1 (]: 9 of 11 START sql view model public.gold_year_kpis ............................. [RUN]
+[0m09:29:23.768957 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movietrends.not_null_silver_movies_original_language.91f71b8f58, now model.movietrends.gold_genre_kpis)
+[0m09:29:23.769472 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movietrends.not_null_silver_movies_movie_id.a903205d5e, now model.movietrends.gold_year_kpis)
+[0m09:29:23.769949 [debug] [Thread-2 (]: Began compiling node model.movietrends.gold_genre_kpis
+[0m09:29:23.770368 [debug] [Thread-1 (]: Began compiling node model.movietrends.gold_year_kpis
+[0m09:29:23.772334 [debug] [Thread-2 (]: Writing injected SQL for node "model.movietrends.gold_genre_kpis"
+[0m09:29:23.775765 [debug] [Thread-1 (]: Writing injected SQL for node "model.movietrends.gold_year_kpis"
+[0m09:29:23.782236 [debug] [Thread-2 (]: Began executing node model.movietrends.gold_genre_kpis
+[0m09:29:23.784677 [debug] [Thread-2 (]: Writing runtime sql for node "model.movietrends.gold_genre_kpis"
+[0m09:29:23.784941 [debug] [Thread-1 (]: Began executing node model.movietrends.gold_year_kpis
+[0m09:29:23.787391 [debug] [Thread-1 (]: Writing runtime sql for node "model.movietrends.gold_year_kpis"
+[0m09:29:23.790423 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:29:23.791691 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: BEGIN
+[0m09:29:23.792253 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m09:29:23.792526 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:29:23.793894 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: BEGIN
+[0m09:29:23.794366 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:29:23.796934 [debug] [Thread-2 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:29:23.797452 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:29:23.797964 [debug] [Thread-1 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.798214 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+
+  create view "warehouse"."public"."gold_genre_kpis__dbt_tmp"
+    
+    
+  as (
+    select
+  trim(unnest(string_to_array(coalesce(genres,''), ','))) as genre,
+  count(*) as movies_count,
+  avg(vote_average) as avg_rating,
+  avg(runtime) as avg_runtime,
+  sum(vote_count) as total_votes
+from "warehouse"."public"."silver_movies"
+where genres is not null and genres <> ''
+group by 1
+order by movies_count desc
+  );
+[0m09:29:23.798713 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:29:23.799518 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+
+  create view "warehouse"."public"."gold_year_kpis__dbt_tmp"
+    
+    
+  as (
+    select
+  release_year,
+  count(*) as movies_count,
+  avg(vote_average) as avg_rating,
+  avg(popularity) as avg_popularity
+from "warehouse"."public"."silver_movies"
+where release_year is not null
+group by 1
+order by release_year
+  );
+[0m09:29:23.801680 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.002 seconds
+[0m09:29:23.801937 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.003 seconds
+[0m09:29:23.804037 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:29:23.806340 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:29:23.806965 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+alter table "warehouse"."public"."gold_year_kpis__dbt_tmp" rename to "gold_year_kpis"
+[0m09:29:23.807906 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+alter table "warehouse"."public"."gold_genre_kpis__dbt_tmp" rename to "gold_genre_kpis"
+[0m09:29:23.808956 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m09:29:23.810186 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m09:29:23.811006 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: COMMIT
+[0m09:29:23.812089 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: COMMIT
+[0m09:29:23.812603 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:29:23.813125 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:29:23.813647 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: COMMIT
+[0m09:29:23.814171 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: COMMIT
+[0m09:29:23.815947 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m09:29:23.817564 [debug] [Thread-1 (]: Applying DROP to: "warehouse"."public"."gold_year_kpis__dbt_backup"
+[0m09:29:23.817809 [debug] [Thread-2 (]: SQL status: COMMIT in 0.003 seconds
+[0m09:29:23.818474 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:29:23.820190 [debug] [Thread-2 (]: Applying DROP to: "warehouse"."public"."gold_genre_kpis__dbt_backup"
+[0m09:29:23.820738 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+drop view if exists "warehouse"."public"."gold_year_kpis__dbt_backup" cascade
+[0m09:29:23.821531 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:29:23.822509 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m09:29:23.822908 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+drop view if exists "warehouse"."public"."gold_genre_kpis__dbt_backup" cascade
+[0m09:29:23.824235 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: Close
+[0m09:29:23.825029 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m09:29:23.825577 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a6dbea1fd0>]}
+[0m09:29:23.826514 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: Close
+[0m09:29:23.827226 [info ] [Thread-1 (]: 9 of 11 OK created sql view model public.gold_year_kpis ........................ [[32mCREATE VIEW[0m in 0.06s]
+[0m09:29:23.828075 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1879988c-7991-48aa-9645-2b706e2c4518', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a744ddf590>]}
+[0m09:29:23.828762 [debug] [Thread-1 (]: Finished running node model.movietrends.gold_year_kpis
+[0m09:29:23.829540 [info ] [Thread-2 (]: 8 of 11 OK created sql view model public.gold_genre_kpis ....................... [[32mCREATE VIEW[0m in 0.06s]
+[0m09:29:23.830453 [debug] [Thread-3 (]: Began running node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:29:23.830908 [debug] [Thread-2 (]: Finished running node model.movietrends.gold_genre_kpis
+[0m09:29:23.831475 [info ] [Thread-3 (]: 10 of 11 START test not_null_gold_year_kpis_release_year ....................... [RUN]
+[0m09:29:23.832257 [debug] [Thread-1 (]: Began running node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:29:23.832659 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.movietrends.not_null_silver_movies_release_year.501ba22a4c, now test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b)
+[0m09:29:23.833132 [info ] [Thread-1 (]: 11 of 11 START test not_null_gold_genre_kpis_genre ............................. [RUN]
+[0m09:29:23.833672 [debug] [Thread-3 (]: Began compiling node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:29:23.834290 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movietrends.gold_year_kpis, now test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86)
+[0m09:29:23.837014 [debug] [Thread-3 (]: Writing injected SQL for node "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:29:23.837591 [debug] [Thread-1 (]: Began compiling node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:29:23.840833 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:29:23.845258 [debug] [Thread-3 (]: Began executing node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:29:23.847261 [debug] [Thread-3 (]: Writing runtime sql for node "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:29:23.847554 [debug] [Thread-1 (]: Began executing node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:29:23.850460 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:29:23.855749 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:29:23.856660 [debug] [Thread-3 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: BEGIN
+[0m09:29:23.857475 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m09:29:23.858053 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:29:23.858700 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: BEGIN
+[0m09:29:23.859281 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:29:23.862031 [debug] [Thread-3 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:29:23.862595 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:29:23.863215 [debug] [Thread-1 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.863573 [debug] [Thread-3 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select release_year
+from "warehouse"."public"."gold_year_kpis"
+where release_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.864170 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:29:23.864936 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select genre
+from "warehouse"."public"."gold_genre_kpis"
+where genre is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:29:23.865506 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:29:23.866635 [debug] [Thread-3 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: ROLLBACK
+[0m09:29:23.866873 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:29:23.867389 [debug] [Thread-3 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: Close
+[0m09:29:23.868732 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: ROLLBACK
+[0m09:29:23.869488 [info ] [Thread-3 (]: 10 of 11 PASS not_null_gold_year_kpis_release_year ............................. [[32mPASS[0m in 0.04s]
+[0m09:29:23.870026 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: Close
+[0m09:29:23.871132 [debug] [Thread-3 (]: Finished running node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:29:23.872225 [info ] [Thread-1 (]: 11 of 11 PASS not_null_gold_genre_kpis_genre ................................... [[32mPASS[0m in 0.04s]
+[0m09:29:23.873768 [debug] [Thread-1 (]: Finished running node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:29:23.875456 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.875997 [debug] [MainThread]: On master: BEGIN
+[0m09:29:23.876434 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m09:29:23.880216 [debug] [MainThread]: SQL status: BEGIN in 0.004 seconds
+[0m09:29:23.880707 [debug] [MainThread]: On master: COMMIT
+[0m09:29:23.881108 [debug] [MainThread]: Using postgres connection "master"
+[0m09:29:23.881500 [debug] [MainThread]: On master: COMMIT
+[0m09:29:23.881974 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m09:29:23.882336 [debug] [MainThread]: On master: Close
+[0m09:29:23.882776 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:29:23.883200 [debug] [MainThread]: Connection 'test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86' was properly closed.
+[0m09:29:23.883638 [debug] [MainThread]: Connection 'model.movietrends.gold_genre_kpis' was properly closed.
+[0m09:29:23.884030 [debug] [MainThread]: Connection 'test.movietrends.unique_silver_movies_movie_id.1e3141e085' was properly closed.
+[0m09:29:23.884366 [debug] [MainThread]: Connection 'test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b' was properly closed.
+[0m09:29:23.884801 [info ] [MainThread]: 
+[0m09:29:23.885342 [info ] [MainThread]: Finished running 8 data tests, 3 view models in 0 hours 0 minutes and 0.55 seconds (0.55s).
+[0m09:29:23.886867 [debug] [MainThread]: Command end result
+[0m09:29:23.907823 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt/movietrends/target/manifest.json
+[0m09:29:23.910842 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt/movietrends/target/semantic_manifest.json
+[0m09:29:23.917637 [debug] [MainThread]: Wrote artifact RunExecutionResult to /opt/airflow/dbt/movietrends/target/run_results.json
+[0m09:29:23.918166 [info ] [MainThread]: 
+[0m09:29:23.918797 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m09:29:23.920186 [info ] [MainThread]: 
+[0m09:29:23.920760 [info ] [MainThread]: Done. PASS=11 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=11
+[0m09:29:23.922270 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.9298145, "process_in_blocks": "11104", "process_kernel_time": 0.265317, "process_mem_max_rss": "135924", "process_out_blocks": "0", "process_user_time": 2.312618}
+[0m09:29:23.922917 [debug] [MainThread]: Command `dbt build` succeeded at 09:29:23.922832 after 1.93 seconds
+[0m09:29:23.924759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a74a9dd990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a74aa08190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a74aa0bed0>]}
+[0m09:29:23.926652 [debug] [MainThread]: Flushing usage events
+[0m09:29:24.359814 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:10:29.360304 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797603e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797663810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797663990>]}
+
+
+============================== 09:10:29.365227 | d16c11d5-9973-4f25-b17c-e3a46493470d ==============================
+[0m09:10:29.365227 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:10:29.365958 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'log_path': '/opt/airflow/dbt/movietrends/logs', 'use_colors': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'write_json': 'True', 'log_format': 'default', 'version_check': 'True', 'profiles_dir': '/opt/airflow/dbt/movietrends', 'empty': 'None', 'warn_error': 'None', 'debug': 'False', 'target_path': 'None', 'printer_width': '80', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt deps', 'fail_fast': 'False', 'introspect': 'True', 'quiet': 'False', 'static_parser': 'True'}
+[0m09:10:29.511233 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd16c11d5-9973-4f25-b17c-e3a46493470d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797663e90>]}
+[0m09:10:29.541746 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m09:10:29.548996 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m09:10:29.550441 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.23353334, "process_in_blocks": "54168", "process_kernel_time": 0.190948, "process_mem_max_rss": "109336", "process_out_blocks": "2328", "process_user_time": 1.209342}
+[0m09:10:29.551202 [debug] [MainThread]: Command `dbt deps` succeeded at 09:10:29.551107 after 0.23 seconds
+[0m09:10:29.553040 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797667d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797667b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718797504450>]}
+[0m09:10:29.554536 [debug] [MainThread]: Flushing usage events
+[0m09:10:30.086136 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:10:31.511037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e543de610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e5458f9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e543df990>]}
+
+
+============================== 09:10:31.515466 | 0facf022-849a-49f3-b314-da67acf1bae1 ==============================
+[0m09:10:31.515466 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:10:31.516194 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'invocation_command': 'dbt build', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_path': '/opt/airflow/dbt/movietrends/logs', 'partial_parse': 'True', 'printer_width': '80', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'profiles_dir': '/opt/airflow/dbt/movietrends', 'static_parser': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'empty': 'False', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'write_json': 'True'}
+[0m09:10:31.650655 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e53dafe50>]}
+[0m09:10:31.690564 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e56c82690>]}
+[0m09:10:31.694670 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m09:10:31.744855 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m09:10:31.989597 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m09:10:31.991137 [debug] [MainThread]: Partial parsing: updated file: dbt://macros/materializations/tests/unit.sql
+[0m09:10:31.992617 [debug] [MainThread]: Partial parsing: updated file: dbt://macros/materializations/tests/test.sql
+[0m09:10:32.066872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e52dd0910>]}
+[0m09:10:32.135688 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt/movietrends/target/manifest.json
+[0m09:10:32.138947 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt/movietrends/target/semantic_manifest.json
+[0m09:10:32.194847 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e52944190>]}
+[0m09:10:32.195528 [info ] [MainThread]: Found 3 models, 8 data tests, 1 source, 462 macros
+[0m09:10:32.197342 [info ] [MainThread]: 
+[0m09:10:32.198589 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m09:10:32.199287 [info ] [MainThread]: 
+[0m09:10:32.200035 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m09:10:32.202936 [debug] [ThreadPool]: Acquiring new postgres connection 'list_warehouse'
+[0m09:10:32.227327 [debug] [ThreadPool]: Using postgres connection "list_warehouse"
+[0m09:10:32.228879 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m09:10:32.230190 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:10:32.238800 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.009 seconds
+[0m09:10:32.240058 [debug] [ThreadPool]: On list_warehouse: Close
+[0m09:10:32.241779 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now list_warehouse_public)
+[0m09:10:32.245468 [debug] [ThreadPool]: Using postgres connection "list_warehouse_public"
+[0m09:10:32.246152 [debug] [ThreadPool]: On list_warehouse_public: BEGIN
+[0m09:10:32.247296 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:10:32.251035 [debug] [ThreadPool]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.251575 [debug] [ThreadPool]: Using postgres connection "list_warehouse_public"
+[0m09:10:32.252074 [debug] [ThreadPool]: On list_warehouse_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "list_warehouse_public"} */
+select
+      'warehouse' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'warehouse' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'warehouse' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m09:10:32.258736 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.006 seconds
+[0m09:10:32.259977 [debug] [ThreadPool]: On list_warehouse_public: ROLLBACK
+[0m09:10:32.260770 [debug] [ThreadPool]: On list_warehouse_public: Close
+[0m09:10:32.263849 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.264431 [debug] [MainThread]: On master: BEGIN
+[0m09:10:32.264954 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:10:32.268824 [debug] [MainThread]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.269505 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.270095 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m09:10:32.274195 [debug] [MainThread]: SQL status: SELECT 0 in 0.004 seconds
+[0m09:10:32.275150 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e515de010>]}
+[0m09:10:32.275740 [debug] [MainThread]: On master: ROLLBACK
+[0m09:10:32.276474 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.278248 [debug] [MainThread]: On master: BEGIN
+[0m09:10:32.278853 [debug] [MainThread]: SQL status: BEGIN in 0.000 seconds
+[0m09:10:32.279308 [debug] [MainThread]: On master: COMMIT
+[0m09:10:32.279766 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.280211 [debug] [MainThread]: On master: COMMIT
+[0m09:10:32.280859 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m09:10:32.281394 [debug] [MainThread]: On master: Close
+[0m09:10:32.285604 [debug] [Thread-1 (]: Began running node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:10:32.285899 [debug] [Thread-2 (]: Began running node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:10:32.286432 [info ] [Thread-1 (]: 1 of 11 START test source_not_null_warehouse_bronze_movies_movie_id ............ [RUN]
+[0m09:10:32.287206 [info ] [Thread-2 (]: 2 of 11 START test source_unique_warehouse_bronze_movies_movie_id .............. [RUN]
+[0m09:10:32.287812 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_warehouse_public, now test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee)
+[0m09:10:32.288441 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b'
+[0m09:10:32.289015 [debug] [Thread-1 (]: Began compiling node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:10:32.290341 [debug] [Thread-2 (]: Began compiling node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:10:32.299161 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:10:32.302707 [debug] [Thread-2 (]: Writing injected SQL for node "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:10:32.307409 [debug] [Thread-2 (]: Began executing node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:10:32.313807 [debug] [Thread-1 (]: Began executing node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:10:32.317030 [debug] [Thread-2 (]: Writing runtime sql for node "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:10:32.319488 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:10:32.329517 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:10:32.331920 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: BEGIN
+[0m09:10:32.335503 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m09:10:32.335897 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:10:32.337071 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: BEGIN
+[0m09:10:32.337863 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:10:32.340521 [debug] [Thread-2 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:10:32.341091 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"
+[0m09:10:32.341576 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."public"."bronze_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.342040 [debug] [Thread-1 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.342645 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"
+[0m09:10:32.343158 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "warehouse"."public"."bronze_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.344785 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.345042 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.003 seconds
+[0m09:10:32.347661 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: ROLLBACK
+[0m09:10:32.348766 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: ROLLBACK
+[0m09:10:32.349420 [debug] [Thread-1 (]: On test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee: Close
+[0m09:10:32.349996 [debug] [Thread-2 (]: On test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b: Close
+[0m09:10:32.350660 [info ] [Thread-1 (]: 1 of 11 PASS source_not_null_warehouse_bronze_movies_movie_id .................. [[32mPASS[0m in 0.06s]
+[0m09:10:32.351684 [info ] [Thread-2 (]: 2 of 11 PASS source_unique_warehouse_bronze_movies_movie_id .................... [[32mPASS[0m in 0.06s]
+[0m09:10:32.352377 [debug] [Thread-1 (]: Finished running node test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee
+[0m09:10:32.353044 [debug] [Thread-2 (]: Finished running node test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b
+[0m09:10:32.354365 [debug] [Thread-4 (]: Began running node model.movietrends.silver_movies
+[0m09:10:32.354971 [info ] [Thread-4 (]: 3 of 11 START sql view model public.silver_movies .............................. [RUN]
+[0m09:10:32.355615 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.movietrends.silver_movies'
+[0m09:10:32.356139 [debug] [Thread-4 (]: Began compiling node model.movietrends.silver_movies
+[0m09:10:32.358838 [debug] [Thread-4 (]: Writing injected SQL for node "model.movietrends.silver_movies"
+[0m09:10:32.363897 [debug] [Thread-4 (]: Began executing node model.movietrends.silver_movies
+[0m09:10:32.381945 [debug] [Thread-4 (]: Writing runtime sql for node "model.movietrends.silver_movies"
+[0m09:10:32.388481 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:10:32.389050 [debug] [Thread-4 (]: On model.movietrends.silver_movies: BEGIN
+[0m09:10:32.389490 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m09:10:32.393235 [debug] [Thread-4 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.393753 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:10:32.394210 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+
+  create view "warehouse"."public"."silver_movies__dbt_tmp"
+    
+    
+  as (
+    with src as (
+  select * from "warehouse"."public"."bronze_movies"
+)
+select
+  movie_id,
+  title,
+  release_date,
+  release_year,
+  original_language,
+  popularity,
+  vote_average,
+  vote_count,
+  runtime,
+  revenue,
+  budget,
+  genres
+from src
+where movie_id is not null
+  );
+[0m09:10:32.397094 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.002 seconds
+[0m09:10:32.401554 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:10:32.402180 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+alter table "warehouse"."public"."silver_movies__dbt_tmp" rename to "silver_movies"
+[0m09:10:32.402924 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m09:10:32.410440 [debug] [Thread-4 (]: On model.movietrends.silver_movies: COMMIT
+[0m09:10:32.411061 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:10:32.411558 [debug] [Thread-4 (]: On model.movietrends.silver_movies: COMMIT
+[0m09:10:32.414090 [debug] [Thread-4 (]: SQL status: COMMIT in 0.002 seconds
+[0m09:10:32.417953 [debug] [Thread-4 (]: Applying DROP to: "warehouse"."public"."silver_movies__dbt_backup"
+[0m09:10:32.421594 [debug] [Thread-4 (]: Using postgres connection "model.movietrends.silver_movies"
+[0m09:10:32.422643 [debug] [Thread-4 (]: On model.movietrends.silver_movies: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.silver_movies"} */
+drop view if exists "warehouse"."public"."silver_movies__dbt_backup" cascade
+[0m09:10:32.423987 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m09:10:32.425560 [debug] [Thread-4 (]: On model.movietrends.silver_movies: Close
+[0m09:10:32.427265 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e5149c6d0>]}
+[0m09:10:32.429066 [info ] [Thread-4 (]: 3 of 11 OK created sql view model public.silver_movies ......................... [[32mCREATE VIEW[0m in 0.07s]
+[0m09:10:32.429729 [debug] [Thread-4 (]: Finished running node model.movietrends.silver_movies
+[0m09:10:32.430666 [debug] [Thread-1 (]: Began running node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:10:32.430926 [debug] [Thread-2 (]: Began running node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:10:32.431295 [debug] [Thread-3 (]: Began running node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:10:32.431542 [debug] [Thread-4 (]: Began running node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:10:32.431881 [info ] [Thread-1 (]: 4 of 11 START test not_null_silver_movies_movie_id ............................. [RUN]
+[0m09:10:32.432366 [info ] [Thread-2 (]: 5 of 11 START test not_null_silver_movies_original_language .................... [RUN]
+[0m09:10:32.432873 [info ] [Thread-3 (]: 6 of 11 START test not_null_silver_movies_release_year ......................... [RUN]
+[0m09:10:32.433329 [info ] [Thread-4 (]: 7 of 11 START test unique_silver_movies_movie_id ............................... [RUN]
+[0m09:10:32.433842 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movietrends.source_not_null_warehouse_bronze_movies_movie_id.c4ae70c7ee, now test.movietrends.not_null_silver_movies_movie_id.a903205d5e)
+[0m09:10:32.435313 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movietrends.source_unique_warehouse_bronze_movies_movie_id.d16b0d8c4b, now test.movietrends.not_null_silver_movies_original_language.91f71b8f58)
+[0m09:10:32.435876 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.movietrends.not_null_silver_movies_release_year.501ba22a4c'
+[0m09:10:32.436335 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.movietrends.silver_movies, now test.movietrends.unique_silver_movies_movie_id.1e3141e085)
+[0m09:10:32.436794 [debug] [Thread-1 (]: Began compiling node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:10:32.437300 [debug] [Thread-2 (]: Began compiling node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:10:32.437721 [debug] [Thread-3 (]: Began compiling node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:10:32.438148 [debug] [Thread-4 (]: Began compiling node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:10:32.440665 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:10:32.443140 [debug] [Thread-2 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:10:32.445837 [debug] [Thread-3 (]: Writing injected SQL for node "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:10:32.448122 [debug] [Thread-4 (]: Writing injected SQL for node "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:10:32.466181 [debug] [Thread-1 (]: Began executing node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:10:32.466687 [debug] [Thread-2 (]: Began executing node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:10:32.467416 [debug] [Thread-3 (]: Began executing node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:10:32.469417 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:10:32.469745 [debug] [Thread-4 (]: Began executing node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:10:32.473215 [debug] [Thread-2 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:10:32.475439 [debug] [Thread-3 (]: Writing runtime sql for node "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:10:32.478971 [debug] [Thread-4 (]: Writing runtime sql for node "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:10:32.499173 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:10:32.499906 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:10:32.502638 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: BEGIN
+[0m09:10:32.503197 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:10:32.505359 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: BEGIN
+[0m09:10:32.505896 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:10:32.506857 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m09:10:32.507845 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: BEGIN
+[0m09:10:32.508686 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:10:32.509653 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: BEGIN
+[0m09:10:32.511180 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m09:10:32.513113 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m09:10:32.516426 [debug] [Thread-2 (]: SQL status: BEGIN in 0.010 seconds
+[0m09:10:32.518059 [debug] [Thread-2 (]: Using postgres connection "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"
+[0m09:10:32.518403 [debug] [Thread-1 (]: SQL status: BEGIN in 0.010 seconds
+[0m09:10:32.519466 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_original_language.91f71b8f58"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select original_language
+from "warehouse"."public"."silver_movies"
+where original_language is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.520087 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"
+[0m09:10:32.520614 [debug] [Thread-3 (]: SQL status: BEGIN in 0.009 seconds
+[0m09:10:32.520925 [debug] [Thread-4 (]: SQL status: BEGIN in 0.008 seconds
+[0m09:10:32.521529 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_movie_id.a903205d5e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "warehouse"."public"."silver_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.521789 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.522187 [debug] [Thread-3 (]: Using postgres connection "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"
+[0m09:10:32.522631 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.unique_silver_movies_movie_id.1e3141e085"
+[0m09:10:32.524038 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: ROLLBACK
+[0m09:10:32.524310 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.524713 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_silver_movies_release_year.501ba22a4c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select release_year
+from "warehouse"."public"."silver_movies"
+where release_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.525478 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.unique_silver_movies_movie_id.1e3141e085"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."public"."silver_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.526061 [debug] [Thread-2 (]: On test.movietrends.not_null_silver_movies_original_language.91f71b8f58: Close
+[0m09:10:32.526948 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: ROLLBACK
+[0m09:10:32.528383 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.529093 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.529699 [info ] [Thread-2 (]: 5 of 11 PASS not_null_silver_movies_original_language .......................... [[32mPASS[0m in 0.09s]
+[0m09:10:32.530257 [debug] [Thread-1 (]: On test.movietrends.not_null_silver_movies_movie_id.a903205d5e: Close
+[0m09:10:32.531252 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: ROLLBACK
+[0m09:10:32.532250 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: ROLLBACK
+[0m09:10:32.532812 [debug] [Thread-2 (]: Finished running node test.movietrends.not_null_silver_movies_original_language.91f71b8f58
+[0m09:10:32.533536 [info ] [Thread-1 (]: 4 of 11 PASS not_null_silver_movies_movie_id ................................... [[32mPASS[0m in 0.10s]
+[0m09:10:32.534049 [debug] [Thread-3 (]: On test.movietrends.not_null_silver_movies_release_year.501ba22a4c: Close
+[0m09:10:32.534766 [debug] [Thread-4 (]: On test.movietrends.unique_silver_movies_movie_id.1e3141e085: Close
+[0m09:10:32.535695 [debug] [Thread-1 (]: Finished running node test.movietrends.not_null_silver_movies_movie_id.a903205d5e
+[0m09:10:32.536302 [info ] [Thread-3 (]: 6 of 11 PASS not_null_silver_movies_release_year ............................... [[32mPASS[0m in 0.10s]
+[0m09:10:32.536825 [info ] [Thread-4 (]: 7 of 11 PASS unique_silver_movies_movie_id ..................................... [[32mPASS[0m in 0.10s]
+[0m09:10:32.539097 [debug] [Thread-3 (]: Finished running node test.movietrends.not_null_silver_movies_release_year.501ba22a4c
+[0m09:10:32.539612 [debug] [Thread-4 (]: Finished running node test.movietrends.unique_silver_movies_movie_id.1e3141e085
+[0m09:10:32.540663 [debug] [Thread-2 (]: Began running node model.movietrends.gold_genre_kpis
+[0m09:10:32.540902 [debug] [Thread-1 (]: Began running node model.movietrends.gold_year_kpis
+[0m09:10:32.541467 [info ] [Thread-2 (]: 8 of 11 START sql view model public.gold_genre_kpis ............................ [RUN]
+[0m09:10:32.541984 [info ] [Thread-1 (]: 9 of 11 START sql view model public.gold_year_kpis ............................. [RUN]
+[0m09:10:32.543438 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movietrends.not_null_silver_movies_original_language.91f71b8f58, now model.movietrends.gold_genre_kpis)
+[0m09:10:32.543924 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movietrends.not_null_silver_movies_movie_id.a903205d5e, now model.movietrends.gold_year_kpis)
+[0m09:10:32.544383 [debug] [Thread-2 (]: Began compiling node model.movietrends.gold_genre_kpis
+[0m09:10:32.544796 [debug] [Thread-1 (]: Began compiling node model.movietrends.gold_year_kpis
+[0m09:10:32.548009 [debug] [Thread-2 (]: Writing injected SQL for node "model.movietrends.gold_genre_kpis"
+[0m09:10:32.549828 [debug] [Thread-1 (]: Writing injected SQL for node "model.movietrends.gold_year_kpis"
+[0m09:10:32.552944 [debug] [Thread-2 (]: Began executing node model.movietrends.gold_genre_kpis
+[0m09:10:32.554106 [debug] [Thread-1 (]: Began executing node model.movietrends.gold_year_kpis
+[0m09:10:32.555990 [debug] [Thread-2 (]: Writing runtime sql for node "model.movietrends.gold_genre_kpis"
+[0m09:10:32.558125 [debug] [Thread-1 (]: Writing runtime sql for node "model.movietrends.gold_year_kpis"
+[0m09:10:32.561055 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:10:32.564362 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:10:32.564622 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: BEGIN
+[0m09:10:32.565647 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: BEGIN
+[0m09:10:32.566149 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m09:10:32.566643 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:10:32.570804 [debug] [Thread-2 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:10:32.571086 [debug] [Thread-1 (]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.571553 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:10:32.572033 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:10:32.572494 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+
+  create view "warehouse"."public"."gold_genre_kpis__dbt_tmp"
+    
+    
+  as (
+    select
+  trim(unnest(string_to_array(coalesce(genres,''), ','))) as genre,
+  count(*) as movies_count,
+  avg(vote_average) as avg_rating,
+  avg(runtime) as avg_runtime,
+  sum(vote_count) as total_votes
+from "warehouse"."public"."silver_movies"
+where genres is not null and genres <> ''
+group by 1
+order by movies_count desc
+  );
+[0m09:10:32.572934 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+
+  create view "warehouse"."public"."gold_year_kpis__dbt_tmp"
+    
+    
+  as (
+    select
+  release_year,
+  count(*) as movies_count,
+  avg(vote_average) as avg_rating,
+  avg(popularity) as avg_popularity
+from "warehouse"."public"."silver_movies"
+where release_year is not null
+group by 1
+order by release_year
+  );
+[0m09:10:32.576518 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.002 seconds
+[0m09:10:32.578586 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:10:32.578855 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.004 seconds
+[0m09:10:32.579338 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+alter table "warehouse"."public"."gold_year_kpis__dbt_tmp" rename to "gold_year_kpis"
+[0m09:10:32.581194 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:10:32.581923 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m09:10:32.582261 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+alter table "warehouse"."public"."gold_genre_kpis__dbt_tmp" rename to "gold_genre_kpis"
+[0m09:10:32.583302 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: COMMIT
+[0m09:10:32.584024 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:10:32.584265 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m09:10:32.584755 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: COMMIT
+[0m09:10:32.585815 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: COMMIT
+[0m09:10:32.586558 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:10:32.586978 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: COMMIT
+[0m09:10:32.587558 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m09:10:32.589363 [debug] [Thread-1 (]: Applying DROP to: "warehouse"."public"."gold_year_kpis__dbt_backup"
+[0m09:10:32.589606 [debug] [Thread-2 (]: SQL status: COMMIT in 0.002 seconds
+[0m09:10:32.590282 [debug] [Thread-1 (]: Using postgres connection "model.movietrends.gold_year_kpis"
+[0m09:10:32.592569 [debug] [Thread-2 (]: Applying DROP to: "warehouse"."public"."gold_genre_kpis__dbt_backup"
+[0m09:10:32.593074 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_year_kpis"} */
+drop view if exists "warehouse"."public"."gold_year_kpis__dbt_backup" cascade
+[0m09:10:32.593895 [debug] [Thread-2 (]: Using postgres connection "model.movietrends.gold_genre_kpis"
+[0m09:10:32.594843 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m09:10:32.595434 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "model.movietrends.gold_genre_kpis"} */
+drop view if exists "warehouse"."public"."gold_genre_kpis__dbt_backup" cascade
+[0m09:10:32.596443 [debug] [Thread-1 (]: On model.movietrends.gold_year_kpis: Close
+[0m09:10:32.597188 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m09:10:32.597617 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e5020a010>]}
+[0m09:10:32.598510 [debug] [Thread-2 (]: On model.movietrends.gold_genre_kpis: Close
+[0m09:10:32.599164 [info ] [Thread-1 (]: 9 of 11 OK created sql view model public.gold_year_kpis ........................ [[32mCREATE VIEW[0m in 0.05s]
+[0m09:10:32.599784 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0facf022-849a-49f3-b314-da67acf1bae1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e5020a950>]}
+[0m09:10:32.600296 [debug] [Thread-1 (]: Finished running node model.movietrends.gold_year_kpis
+[0m09:10:32.601269 [info ] [Thread-2 (]: 8 of 11 OK created sql view model public.gold_genre_kpis ....................... [[32mCREATE VIEW[0m in 0.06s]
+[0m09:10:32.602114 [debug] [Thread-4 (]: Began running node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:10:32.602665 [debug] [Thread-2 (]: Finished running node model.movietrends.gold_genre_kpis
+[0m09:10:32.603132 [info ] [Thread-4 (]: 10 of 11 START test not_null_gold_year_kpis_release_year ....................... [RUN]
+[0m09:10:32.603788 [debug] [Thread-1 (]: Began running node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:10:32.604402 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.movietrends.unique_silver_movies_movie_id.1e3141e085, now test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b)
+[0m09:10:32.604946 [info ] [Thread-1 (]: 11 of 11 START test not_null_gold_genre_kpis_genre ............................. [RUN]
+[0m09:10:32.605511 [debug] [Thread-4 (]: Began compiling node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:10:32.606058 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movietrends.gold_year_kpis, now test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86)
+[0m09:10:32.608696 [debug] [Thread-4 (]: Writing injected SQL for node "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:10:32.609397 [debug] [Thread-1 (]: Began compiling node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:10:32.612158 [debug] [Thread-1 (]: Writing injected SQL for node "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:10:32.616110 [debug] [Thread-4 (]: Began executing node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:10:32.620172 [debug] [Thread-4 (]: Writing runtime sql for node "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:10:32.620456 [debug] [Thread-1 (]: Began executing node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:10:32.623100 [debug] [Thread-1 (]: Writing runtime sql for node "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:10:32.628168 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:10:32.628709 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:10:32.628963 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: BEGIN
+[0m09:10:32.629546 [debug] [Thread-4 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: BEGIN
+[0m09:10:32.630010 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:10:32.630435 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m09:10:32.635846 [debug] [Thread-4 (]: SQL status: BEGIN in 0.005 seconds
+[0m09:10:32.636448 [debug] [Thread-1 (]: SQL status: BEGIN in 0.006 seconds
+[0m09:10:32.637229 [debug] [Thread-4 (]: Using postgres connection "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"
+[0m09:10:32.638209 [debug] [Thread-1 (]: Using postgres connection "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"
+[0m09:10:32.639862 [debug] [Thread-4 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select release_year
+from "warehouse"."public"."gold_year_kpis"
+where release_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.642037 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "movietrends", "target_name": "dev", "node_id": "test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select genre
+from "warehouse"."public"."gold_genre_kpis"
+where genre is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m09:10:32.643573 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.644335 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.001 seconds
+[0m09:10:32.645297 [debug] [Thread-4 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: ROLLBACK
+[0m09:10:32.647736 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: ROLLBACK
+[0m09:10:32.649437 [debug] [Thread-4 (]: On test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b: Close
+[0m09:10:32.652117 [debug] [Thread-1 (]: On test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86: Close
+[0m09:10:32.653441 [info ] [Thread-4 (]: 10 of 11 PASS not_null_gold_year_kpis_release_year ............................. [[32mPASS[0m in 0.05s]
+[0m09:10:32.654226 [info ] [Thread-1 (]: 11 of 11 PASS not_null_gold_genre_kpis_genre ................................... [[32mPASS[0m in 0.05s]
+[0m09:10:32.654997 [debug] [Thread-4 (]: Finished running node test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b
+[0m09:10:32.655664 [debug] [Thread-1 (]: Finished running node test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86
+[0m09:10:32.657514 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.657981 [debug] [MainThread]: On master: BEGIN
+[0m09:10:32.658378 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m09:10:32.661905 [debug] [MainThread]: SQL status: BEGIN in 0.004 seconds
+[0m09:10:32.662394 [debug] [MainThread]: On master: COMMIT
+[0m09:10:32.663995 [debug] [MainThread]: Using postgres connection "master"
+[0m09:10:32.664437 [debug] [MainThread]: On master: COMMIT
+[0m09:10:32.664950 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m09:10:32.665427 [debug] [MainThread]: On master: Close
+[0m09:10:32.665931 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:10:32.666348 [debug] [MainThread]: Connection 'test.movietrends.not_null_gold_genre_kpis_genre.eef4c5fe86' was properly closed.
+[0m09:10:32.666802 [debug] [MainThread]: Connection 'model.movietrends.gold_genre_kpis' was properly closed.
+[0m09:10:32.667202 [debug] [MainThread]: Connection 'test.movietrends.not_null_gold_year_kpis_release_year.6adc3d363b' was properly closed.
+[0m09:10:32.667792 [debug] [MainThread]: Connection 'test.movietrends.not_null_silver_movies_release_year.501ba22a4c' was properly closed.
+[0m09:10:32.668319 [info ] [MainThread]: 
+[0m09:10:32.668780 [info ] [MainThread]: Finished running 8 data tests, 3 view models in 0 hours 0 minutes and 0.47 seconds (0.47s).
+[0m09:10:32.671296 [debug] [MainThread]: Command end result
+[0m09:10:32.691175 [debug] [MainThread]: Wrote artifact WritableManifest to /opt/airflow/dbt/movietrends/target/manifest.json
+[0m09:10:32.693710 [debug] [MainThread]: Wrote artifact SemanticManifest to /opt/airflow/dbt/movietrends/target/semantic_manifest.json
+[0m09:10:32.699341 [debug] [MainThread]: Wrote artifact RunExecutionResult to /opt/airflow/dbt/movietrends/target/run_results.json
+[0m09:10:32.699845 [info ] [MainThread]: 
+[0m09:10:32.700527 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m09:10:32.701336 [info ] [MainThread]: 
+[0m09:10:32.701833 [info ] [MainThread]: Done. PASS=11 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=11
+[0m09:10:32.702839 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.2357763, "process_in_blocks": "8704", "process_kernel_time": 0.249133, "process_mem_max_rss": "130328", "process_out_blocks": "0", "process_user_time": 1.659549}
+[0m09:10:32.703314 [debug] [MainThread]: Command `dbt build` succeeded at 09:10:32.703247 after 1.24 seconds
+[0m09:10:32.703724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e58862b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e52d9ae10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789e58677390>]}
+[0m09:10:32.704127 [debug] [MainThread]: Flushing usage events
+[0m09:10:33.152539 [debug] [MainThread]: An error was encountered while trying to flush usage events

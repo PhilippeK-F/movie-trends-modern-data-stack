@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: silver_movies
+    columns:
+      - name: movie_id
+        tests: [not_null, unique]
+      - name: release_year
+        tests: [not_null]
+      - name: original_language
+        tests: [not_null]

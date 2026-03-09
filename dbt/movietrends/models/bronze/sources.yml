@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: warehouse
+    schema: public
+    tables:
+      - name: bronze_movies
+        columns:
+          - name: movie_id
+            tests: [not_null, unique]

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: gold_genre_kpis
+    columns:
+      - name: genre
+        tests: [not_null]
+  - name: gold_year_kpis
+    columns:
+      - name: release_year
+        tests: [not_null]
